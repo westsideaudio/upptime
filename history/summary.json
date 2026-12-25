@@ -5,18 +5,19 @@
     "icon": "https://icons.duckduckgo.com/ip3/www.westsideaudio-sg.com.ico",
     "slug": "westside-audio",
     "status": "down",
-    "uptime": "44.23%",
+    "uptime": "44.17%",
     "uptimeDay": "0.00%",
     "uptimeWeek": "0.00%",
     "uptimeMonth": "1.38%",
     "uptimeYear": "0.00%",
     "time": 325,
-    "timeDay": 142,
-    "timeWeek": 189,
-    "timeMonth": 131,
+    "timeDay": 87,
+    "timeWeek": 174,
+    "timeMonth": 132,
     "timeYear": 134,
     "dailyMinutesDown": {
-      "2026-12-24": 348,
+      "2026-12-25": 339,
+      "2026-12-24": 1440,
       "2026-12-23": 1440,
       "2026-12-22": 1440,
       "2026-12-21": 1440,
@@ -379,8 +380,7 @@
       "2025-12-29": 1440,
       "2025-12-28": 1440,
       "2025-12-27": 1440,
-      "2025-12-26": 1440,
-      "2025-12-25": 1440
+      "2025-12-26": 1440
     }
   }
 ]
